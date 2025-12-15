@@ -1,0 +1,8 @@
+.env
+node_modules/
+.nuxt/
+.output/
+dist/
+*.log
+.DS_Store
+postgres_data_new/

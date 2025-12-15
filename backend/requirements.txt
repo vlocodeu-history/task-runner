@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+psycopg2-binary
+python-jose
+passlib[bcrypt]
+pydantic[email]
+python-multipart
+bcrypt==4.0.1
